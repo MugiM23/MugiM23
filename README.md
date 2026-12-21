@@ -8,7 +8,7 @@ I've spent 6+ years shipping corporate banking platforms, GenAI tools and consum
 - ⚡ Cut First Contentful Paint by **40%** with code-splitting and lazy loading
 - 🧩 Built config-driven UIs with feature flags and RBAC, and micro-frontends with Module Federation
 - 📱 Shipped React Native apps on iOS and Android, with Sentry and Crashlytics
-- 🌍 Open to senior frontend / React Native roles in **Europe and the UK**
+- 🌍 Open to senior frontend / React Native roles in **Europe and the UAE**
 
 ### 🛠 Toolkit
 
