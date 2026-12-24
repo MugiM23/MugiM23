@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Mugesh 👋</h1>
+<h1 align="left">Hi, I'm Mugesh Kumar M 👋</h1>
 
 **Senior Front-End Engineer · Technical Lead** — I build web and mobile apps with **React, React Native and TypeScript**.
 
